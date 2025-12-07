@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="12" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-26T14:41:03 IST" name="TutorialsNinja Automation suite" finished-at="2025-11-26T14:42:03 IST" duration-ms="59511">
+    <groups>
+    </groups>
+    <test started-at="2025-11-26T14:41:03 IST" name="TutorialsNinja Testscases" finished-at="2025-11-26T14:42:03 IST" duration-ms="59511">
+      <class name="com.tutorialsninja.qa.testcases.RegisterTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:03 IST" name="setup" finished-at="2025-11-26T14:41:07 IST" duration-ms="3987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="RegisterwithMandatoryfields()[pri:1, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:07 IST" name="RegisterwithMandatoryfields" finished-at="2025-11-26T14:41:10 IST" duration-ms="2250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterwithMandatoryfields -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:10 IST" name="Teardown" finished-at="2025-11-26T14:41:10 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:10 IST" name="setup" finished-at="2025-11-26T14:41:13 IST" duration-ms="3322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="RegisterwithallFields()[pri:2, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:13 IST" name="RegisterwithallFields" finished-at="2025-11-26T14:41:16 IST" duration-ms="2567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterwithallFields -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:16 IST" name="Teardown" finished-at="2025-11-26T14:41:16 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:16 IST" name="setup" finished-at="2025-11-26T14:41:20 IST" duration-ms="3950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="RegisterwithExistingEmail()[pri:3, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:20 IST" name="RegisterwithExistingEmail" finished-at="2025-11-26T14:41:22 IST" duration-ms="2028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterwithExistingEmail -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:22 IST" name="Teardown" finished-at="2025-11-26T14:41:22 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:22 IST" name="setup" finished-at="2025-11-26T14:41:26 IST" duration-ms="3118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="RegisterwithoutDetails()[pri:4, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:26 IST" name="RegisterwithoutDetails" finished-at="2025-11-26T14:41:26 IST" duration-ms="903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterwithoutDetails -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.RegisterTest@2b71e916]" started-at="2025-11-26T14:41:26 IST" name="Teardown" finished-at="2025-11-26T14:41:27 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+      </class> <!-- com.tutorialsninja.qa.testcases.RegisterTest -->
+      <class name="com.tutorialsninja.qa.testcases.SearchTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:41:56 IST" name="setup" finished-at="2025-11-26T14:41:59 IST" duration-ms="2304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="searchwithValidProduct()[pri:1, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:41:59 IST" name="searchwithValidProduct" finished-at="2025-11-26T14:41:59 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchwithValidProduct -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:41:59 IST" name="Teardown" finished-at="2025-11-26T14:41:59 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:41:59 IST" name="setup" finished-at="2025-11-26T14:42:02 IST" duration-ms="2241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="searchInvalidProduct()[pri:2, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:42:02 IST" name="searchInvalidProduct" finished-at="2025-11-26T14:42:02 IST" duration-ms="471" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Msg not displayed expected [null] but found [There is no product that matches the search criteria.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Msg not displayed expected [null] but found [There is no product that matches the search criteria.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.tutorialsninja.qa.testcases.SearchTest.searchInvalidProduct(SearchTest.java:41)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchInvalidProduct -->
+        <test-method is-config="true" signature="Teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:42:02 IST" name="Teardown" finished-at="2025-11-26T14:42:03 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Teardown -->
+        <test-method signature="searchwithoutproduct()[pri:3, instance:com.tutorialsninja.qa.testcases.SearchTest@6743e411]" started-at="2025-11-26T14:42:03 IST" name="searchwithoutproduct" finished-at="2025-11-26T14:42:03 IST" depends-on-methods="com.tutorialsninja.qa.testcases.SearchTest.searchInvalidProduct" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method com.tutorialsninja.qa.testcases.SearchTest.searchwithoutproduct() on instance com.tutorialsninja.qa.testcases.SearchTest@6743e411 depends on not successfully finished methods 
+[com.tutorialsninja.qa.testcases.SearchTest.searchInvalidProduct() on instance com.tutorialsninja.qa.testcases.SearchTest@6743e411]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method com.tutorialsninja.qa.testcases.SearchTest.searchwithoutproduct() on instance com.tutorialsninja.qa.testcases.SearchTest@6743e411 depends on not successfully finished methods 
+[com.tutorialsninja.qa.testcases.SearchTest.searchInvalidProduct() on instance com.tutorialsninja.qa.testcases.SearchTest@6743e411]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchwithoutproduct -->
+      </class> <!-- com.tutorialsninja.qa.testcases.SearchTest -->
+      <class name="com.tutorialsninja.qa.testcases.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:28 IST" name="setup" finished-at="2025-11-26T14:41:30 IST" duration-ms="2656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginwithValidCredential(java.lang.String,java.lang.String)[pri:1, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:30 IST" name="LoginwithValidCredential" data-provider="ValidCredentialSupplier" finished-at="2025-11-26T14:41:32 IST" duration-ms="1371" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sachin@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithValidCredential -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:32 IST" name="teardown" finished-at="2025-11-26T14:41:32 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:32 IST" name="setup" finished-at="2025-11-26T14:41:35 IST" duration-ms="2756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginwithValidCredential(java.lang.String,java.lang.String)[pri:1, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:35 IST" name="LoginwithValidCredential" data-provider="ValidCredentialSupplier" finished-at="2025-11-26T14:41:36 IST" duration-ms="1265" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sachin2@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithValidCredential -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:36 IST" name="teardown" finished-at="2025-11-26T14:41:36 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:36 IST" name="setup" finished-at="2025-11-26T14:41:39 IST" duration-ms="2767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="LoginwithValidCredential(java.lang.String,java.lang.String)[pri:1, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:39 IST" name="LoginwithValidCredential" data-provider="ValidCredentialSupplier" finished-at="2025-11-26T14:41:40 IST" duration-ms="1170" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sachin12@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginwithValidCredential -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:40 IST" name="teardown" finished-at="2025-11-26T14:41:40 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:40 IST" name="setup" finished-at="2025-11-26T14:41:43 IST" duration-ms="2772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginwithInvalidCredentials()[pri:2, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:43 IST" name="loginwithInvalidCredentials" finished-at="2025-11-26T14:41:44 IST" duration-ms="1255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidCredentials -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:44 IST" name="teardown" finished-at="2025-11-26T14:41:45 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:45 IST" name="setup" finished-at="2025-11-26T14:41:47 IST" duration-ms="2662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginwithInvalidEmial()[pri:3, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:47 IST" name="loginwithInvalidEmial" finished-at="2025-11-26T14:41:48 IST" duration-ms="1085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidEmial -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:48 IST" name="teardown" finished-at="2025-11-26T14:41:49 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:49 IST" name="setup" finished-at="2025-11-26T14:41:51 IST" duration-ms="2592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginwithInvalidPassword()[pri:4, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:51 IST" name="loginwithInvalidPassword" finished-at="2025-11-26T14:41:52 IST" duration-ms="1093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidPassword -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:52 IST" name="teardown" finished-at="2025-11-26T14:41:53 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:53 IST" name="setup" finished-at="2025-11-26T14:41:55 IST" duration-ms="2451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginwithoutCredentials()[pri:5, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:55 IST" name="loginwithoutCredentials" finished-at="2025-11-26T14:41:56 IST" duration-ms="1008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithoutCredentials -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.tutorialsninja.qa.testcases.LoginTest@229f66ed]" started-at="2025-11-26T14:41:56 IST" name="teardown" finished-at="2025-11-26T14:41:56 IST" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.tutorialsninja.qa.testcases.LoginTest -->
+    </test> <!-- TutorialsNinja Testscases -->
+  </suite> <!-- TutorialsNinja Automation suite -->
+</testng-results>
