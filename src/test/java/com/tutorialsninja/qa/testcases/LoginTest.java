@@ -46,6 +46,7 @@ public class LoginTest extends Baseclass {
 		login.ClickonLoginButton();
 		AccountPage account = new AccountPage(driver);
 		Assert.assertTrue(account.EdityourAccountInfoAssertion());
+		System.out.println("The test was succesfull");
 		 
 		 	 
 	}
